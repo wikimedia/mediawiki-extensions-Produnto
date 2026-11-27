@@ -5,6 +5,7 @@ namespace MediaWiki\Extension\Produnto\Tests\Integration\Store;
 use MediaWiki\Extension\Produnto\ProduntoServices;
 use MediaWiki\Extension\Produnto\Store\PackageProtectionStore;
 use Wikimedia\Rdbms\IConnectionProvider;
+use Wikimedia\Timestamp\TimestampFormat as TS;
 
 /**
  * @covers \MediaWiki\Extension\Produnto\Store\PackageProtectionStore
@@ -43,7 +44,7 @@ class PackageProtectionStoreTest extends \MediaWikiIntegrationTestCase {
 		$this->assertNull( $store->getProtection( 'example' ) );
 		$store->setProtection( $user, 'example', 'sysop', 'infinity', 'initial' );
 		$this->assertSame( [ 'level' => 'sysop', 'expiry' => 'infinity' ], $store->getProtection( 'example' ) );
-		$expiry = wfTimestamp( TS_MW, time() + 86400 );
+		$expiry = wfTimestamp( TS::MW, time() + 86400 );
 		$store->setProtection( $user, 'example', 'autoconfirmed', $expiry, 'change' );
 		$this->assertSame( [ 'level' => 'autoconfirmed', 'expiry' => $expiry ], $store->getProtection( 'example' ) );
 		$store->setProtection( $user, 'example', '', '', 'remove' );

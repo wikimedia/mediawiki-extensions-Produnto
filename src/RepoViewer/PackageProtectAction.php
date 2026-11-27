@@ -14,6 +14,7 @@ use MediaWiki\Status\Status;
 use MediaWiki\Title\Title;
 use MediaWiki\User\User;
 use MediaWiki\Xml\XmlSelect;
+use Wikimedia\Timestamp\TimestampFormat as TS;
 
 /**
  * Implements protect action for a package.
@@ -131,7 +132,7 @@ class PackageProtectAction extends FormAction {
 			if ( $time === false || $time <= time() ) {
 				return Status::newFatal( 'protect_expiry_invalid' );
 			}
-			$expiry = wfTimestamp( TS_MW, $time );
+			$expiry = wfTimestamp( TS::MW, $time );
 		}
 		$this->protection->setProtection(
 			$authority->getUser(), $this->packageTitle->getDBkey(), $level, $expiry, $data['reason']
