@@ -16,6 +16,11 @@ class SpecialProduntoPackages extends SpecialPage {
 	}
 
 	/** @inheritDoc */
+	protected function getGroupName() {
+		return 'wiki';
+	}
+
+	/** @inheritDoc */
 	public function getRestriction(): string {
 		return 'produnto-update';
 	}

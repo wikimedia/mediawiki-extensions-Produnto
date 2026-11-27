@@ -10,6 +10,11 @@ class ProduntoSandboxPage extends SpecialPage {
 	}
 
 	/** @inheritDoc */
+	protected function getGroupName() {
+		return 'wiki';
+	}
+
+	/** @inheritDoc */
 	public function execute( $subPage ) {
 		$this->setHeaders();
 		$this->requireLogin();
