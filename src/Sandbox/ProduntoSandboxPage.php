@@ -16,7 +16,7 @@ class ProduntoSandboxPage extends SpecialPage {
 		$out = $this->getOutput();
 		$out->addModules( 'ext.produnto.SpecialProduntoSandbox' );
 		// For the early progress spinner
-		$out->addModuleStyles( 'codex-styles' );
+		$out->addModuleStyles( 'ext.produnto.styles' );
 		$out->addElement( 'noscript', [],
 			$this->msg( 'produnto-javascript-required' )->text()
 		);

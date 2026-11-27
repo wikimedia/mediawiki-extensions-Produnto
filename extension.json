@@ -231,6 +231,13 @@
 				"useToast"
 			]
 		},
+		"ext.produnto.styles": {
+			"class": "MediaWiki\\ResourceLoader\\CodexModule",
+			"codexStyleOnly": true,
+			"codexComponents": [
+				"CdxProgressIndicator"
+			]
+		},
 		"ext.produnto.RepoViewer": {
 			"localBasePath": "resources/ext.produnto.RepoViewer",
 			"remoteExtPath": "Produnto/resources/ext.produnto.RepoViewer",

@@ -28,7 +28,7 @@ class SpecialProduntoPackages extends SpecialPage {
 		$out->addModules( 'ext.produnto.Dashboard' );
 
 		// For the early progress spinner
-		$out->addModuleStyles( 'codex-styles' );
+		$out->addModuleStyles( 'ext.produnto.styles' );
 
 		$out->addElement( 'noscript', [],
 			$this->msg( 'produnto-javascript-required' )->text()
