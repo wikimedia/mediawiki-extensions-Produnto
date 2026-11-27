@@ -75,7 +75,7 @@ class UpdaterHooks implements
 		}
 		$updateStatus = $this->updater->getValidationResult( $data );
 		if ( !$updateStatus ) {
-			$this->logger->error( 'MediaWiki.Packages.json saved but we have no validation result' );
+			$this->logger->error( 'MediaWiki:Packages.json saved but we have no validation result' );
 			return;
 		}
 		if ( $updateStatus->isDeployed() ) {
