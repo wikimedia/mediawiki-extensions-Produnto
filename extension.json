@@ -15,7 +15,8 @@
 		"MediaWiki\\Extension\\Produnto\\Maintenance\\": "maintenance/"
 	},
 	"TestAutoloadNamespaces": {
-		"MediaWiki\\Extension\\Produnto\\Tests\\": "tests/phpunit/"
+		"MediaWiki\\Extension\\Produnto\\Tests\\Integration\\": "tests/phpunit/integration/",
+		"MediaWiki\\Extension\\Produnto\\Tests\\Unit\\": "tests/phpunit/unit/"
 	},
 	"config": {
 		"ProduntoServers": {

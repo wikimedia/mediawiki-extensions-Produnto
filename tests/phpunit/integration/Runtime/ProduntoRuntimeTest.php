@@ -1,6 +1,6 @@
 <?php
 
-namespace MediaWiki\Extension\Produnto\Tests\Unit\Runtime;
+namespace MediaWiki\Extension\Produnto\Tests\Integration\Runtime;
 
 use MediaWiki\Extension\Produnto\RepoViewer\RepoLinker;
 use MediaWiki\Extension\Produnto\Runtime\ModuleInfo;
@@ -16,7 +16,7 @@ use MediaWiki\Title\TitleValue;
  * @covers \MediaWiki\Extension\Produnto\Runtime\ProduntoRuntime
  * @covers \MediaWiki\Extension\Produnto\Runtime\SimpleLoader
  */
-class ProduntoRuntimeTest extends \MediaWikiUnitTestCase {
+class ProduntoRuntimeTest extends \MediaWikiIntegrationTestCase {
 	public function testGetModuleInfo() {
 		$infoA1 = new ModuleInfo( 'a', 'init.lua', 'return "loader1"' );
 		$infoA2 = new ModuleInfo( 'a', 'init.lua', 'return "loader2"' );
