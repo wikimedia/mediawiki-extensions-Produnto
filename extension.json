@@ -130,7 +130,10 @@
 		"ext.produnto.Dashboard": {
 			"class": "MediaWiki\\ResourceLoader\\CodexModule",
 			"dependencies": [
+				"mediawiki.api",
 				"mediawiki.DateFormatter",
+				"mediawiki.language",
+				"mediawiki.Title",
 				"vue"
 			],
 			"messages": [
@@ -148,7 +151,6 @@
 				"produnto-dashboard-active",
 				"produnto-dashboard-byline",
 				"produnto-dashboard-byline-license",
-				"produnto-viewer-index-homepage-url",
 				"produnto-dashboard-homepage",
 				"produnto-dashboard-collab",
 				"produnto-dashboard-docs",
@@ -198,7 +200,9 @@
 		"ext.produnto.SpecialProduntoSandbox": {
 			"class": "MediaWiki\\ResourceLoader\\CodexModule",
 			"dependencies": [
+				"mediawiki.api",
 				"mediawiki.DateFormatter",
+				"mediawiki.language",
 				"vue"
 			],
 			"messages": [
