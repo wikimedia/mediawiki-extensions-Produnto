@@ -62,6 +62,14 @@ class ProduntoJsonManifestParserTest extends \MediaWikiUnitTestCase {
 				'{ "type": [] }',
 				'produnto-fetch-manifest-schema'
 			],
+			'array' => [
+				'[]',
+				'produnto-fetch-manifest-schema'
+			],
+			'null' => [
+				'null',
+				'produnto-fetch-manifest-schema'
+			],
 			'module failure' => [
 				'{ "modules": { "foo": "foo.lua" } }',
 				'produnto-fetch-module-missing'

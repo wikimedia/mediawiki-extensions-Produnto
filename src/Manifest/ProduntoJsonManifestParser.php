@@ -19,7 +19,7 @@ class ProduntoJsonManifestParser implements ManifestParser {
 	public function parse( FileCollection $package ): ManifestStatus {
 		$status = new ManifestStatus;
 		$data = $this->parseJson( $package, $status );
-		if ( $data === null ) {
+		if ( !$status->isOK() ) {
 			return $status;
 		}
 
@@ -39,7 +39,7 @@ class ProduntoJsonManifestParser implements ManifestParser {
 	 * Get produnto.json and parse it. Note that existence of the manifest file is
 	 * conventionally already verified by hasManifest().
 	 */
-	private function parseJson( FileCollection $package, ManifestStatus $status ): ?stdClass {
+	private function parseJson( FileCollection $package, ManifestStatus $status ): mixed {
 		$json = $package->getFileContents( 'produnto.json' );
 		// @phan-suppress-next-line PhanTypeMismatchArgumentNullable
 		$jsonStatus = FormatJson::parse( $json );
@@ -56,7 +56,7 @@ class ProduntoJsonManifestParser implements ManifestParser {
 	 * Validate the data against the schema. An exception is only thrown if
 	 * the schema itself is invalid.
 	 */
-	private function validateJson( stdClass $data, ManifestStatus $status ): bool {
+	private function validateJson( mixed $data, ManifestStatus $status ): bool {
 		$validator = new Validator;
 		$validator->validate( $data, $this->getSchema() );
 		if ( !$validator->isValid() ) {

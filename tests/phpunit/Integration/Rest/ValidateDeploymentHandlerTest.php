@@ -92,6 +92,16 @@ class ValidateDeploymentHandlerTest extends \MediaWikiIntegrationTestCase {
 		$this->assertSame( $expected, $data );
 	}
 
+	public function testExecuteMalformedJson() {
+		$response = $this->execute( [
+			'path' => '/rest.php/produnto/v1/deployment/validate',
+			'method' => 'POST',
+			'headers' => [ 'Content-Type' => 'application/json' ],
+			'bodyContents' => '{'
+		] );
+		$this->assertSame( 400, $response->getStatusCode() );
+	}
+
 	private function getProduntoServices() {
 		return new ProduntoServices( $this->getServiceContainer() );
 	}
