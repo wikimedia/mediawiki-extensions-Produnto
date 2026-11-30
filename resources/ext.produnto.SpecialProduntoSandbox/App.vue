@@ -26,16 +26,16 @@
 			<div class="produnto-sandbox-buttons">
 				<cdx-button
 					v-if="sandbox.active"
-					@click="onActivateToggle( index, sandbox.id, true )"
+					@click="onActivateToggle( sandbox.id, true )"
 				>{{ msg( 'produnto-sandbox-deactivate' ) }}</cdx-button>
 				<template v-else>
 					<cdx-button
 						action="destructive"
-						@click="onDelete( index, sandbox.id, false )"
+						@click="onDelete( index, sandbox.id )"
 					>{{ msg( 'produnto-sandbox-delete' ) }}</cdx-button>
 					<cdx-button
 						action="progressive"
-						@click="onActivateToggle( index, sandbox.id, false )"
+						@click="onActivateToggle( sandbox.id, false )"
 					>{{ msg( 'produnto-sandbox-activate' ) }}</cdx-button>
 				</template>
 			</div>
@@ -97,7 +97,7 @@ module.exports = defineComponent( {
 					pollTimer = setTimeout( onPollTimeout, POLL_INTERVAL );
 				}
 			}
-			doFetch().then( onFinally ).catch( onFinally );
+			doFetch().finally( onFinally );
 		}
 
 		async function doFetch() {
@@ -122,7 +122,7 @@ module.exports = defineComponent( {
 			return response;
 		}
 
-		async function onActivateToggle( index, id, isActive ) {
+		async function onActivateToggle( id, isActive ) {
 			const form = new FormData();
 			form.set( 'token', await api.getToken( 'csrf' ) );
 			try {
@@ -143,9 +143,6 @@ module.exports = defineComponent( {
 				} else if ( !isActive ) {
 					sandbox.active = false;
 				}
-			}
-			if ( sandboxes.value[index].id === id ) {
-				sandboxes.value[index].active = !isActive;
 			}
 		}
 
