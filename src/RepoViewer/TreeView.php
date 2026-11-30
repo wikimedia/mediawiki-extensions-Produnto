@@ -102,7 +102,7 @@ class TreeView {
 				}
 				$html .= Html::rawElement(
 					'li',
-					[ 'style' => "margin-left: {$indentPx}px" ],
+					[ 'style' => "margin-inline-start: {$indentPx}px" ],
 					$linkHtml
 				);
 			} else {
@@ -110,7 +110,7 @@ class TreeView {
 					'li',
 					[
 						'class' => 'ext-produnto-viewer-folder',
-						'style' => "margin-left: {$indentPx}px"
+						'style' => "margin-inline-start: {$indentPx}px"
 					],
 					$labelHtml
 				);
