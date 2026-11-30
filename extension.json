@@ -134,6 +134,7 @@
 				"mediawiki.DateFormatter",
 				"mediawiki.language",
 				"mediawiki.Title",
+				"mediawiki.util",
 				"vue"
 			],
 			"messages": [
@@ -203,6 +204,7 @@
 				"mediawiki.api",
 				"mediawiki.DateFormatter",
 				"mediawiki.language",
+				"mediawiki.util",
 				"vue"
 			],
 			"messages": [

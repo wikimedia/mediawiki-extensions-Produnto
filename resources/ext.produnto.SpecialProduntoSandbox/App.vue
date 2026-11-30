@@ -112,7 +112,7 @@ module.exports = defineComponent( {
 
 		async function fetchRest( path, options ) {
 			const response = await fetch(
-				mw.config.get( 'wgScriptPath' ) + '/rest.php/produnto/v1/' + path,
+				mw.util.wikiScript( 'rest' ) + '/produnto/v1/' + path,
 				options !== undefined ? options : {}
 			);
 			initializing.value = false;

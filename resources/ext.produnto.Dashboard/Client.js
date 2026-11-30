@@ -21,7 +21,6 @@ const L10N_PROPS = [
  */
 class Client {
 	constructor() {
-		this.scriptPath = mw.config.get( 'wgScriptPath' );
 		this.langCodes = mw.language.getFallbackLanguageChain();
 		this.packages = new Map();
 		this.deployments = [];
@@ -300,7 +299,7 @@ class Client {
 	 */
 	async fetchJsonRest( path, options ) {
 		options = options || {};
-		const url = this.scriptPath + '/rest.php/produnto/v1/' + path;
+		const url = mw.util.wikiScript( 'rest' ) + '/produnto/v1/' + path;
 		const req = new Request( url, options );
 		const response = await fetch( req );
 		if ( !response.ok ) {
