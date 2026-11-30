@@ -150,6 +150,8 @@
 				"produnto-dashboard-revert-summary",
 				"produnto-dashboard-new-deployment",
 				"produnto-dashboard-active",
+				"produnto-dashboard-deployment-label",
+				"produnto-dashboard-not-deployed",
 				"produnto-dashboard-byline",
 				"produnto-dashboard-byline-license",
 				"produnto-dashboard-homepage",

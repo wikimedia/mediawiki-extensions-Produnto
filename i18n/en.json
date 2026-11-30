@@ -73,6 +73,8 @@
 	"produnto-dashboard-revert-to-this": "Revert to this deployment",
 	"produnto-dashboard-new-deployment": "New deployment",
 	"produnto-dashboard-active": "$1 (active)",
+	"produnto-dashboard-deployment-label": "$1 — $2",
+	"produnto-dashboard-not-deployed": "Not deployed",
 	"produnto-dashboard-byline": "By $1.",
 	"produnto-dashboard-byline-license": "By $1. License: $3.",
 	"produnto-dashboard-homepage": "Home page",

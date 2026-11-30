@@ -120,7 +120,7 @@ module.exports = defineComponent( {
 			versionItems: computed( () => {
 				const versions = props.versions;
 				versions.sort( compareVersionsBackwards );
-				const versionItems = [ { label: 'Not deployed', value: '' } ];
+				const versionItems = [ { label: mw.msg( 'produnto-dashboard-not-deployed' ), value: '' } ];
 				for ( const v of props.versions ) {
 					const item = { label: v, value: v };
 					if ( v === props.deployed ) {

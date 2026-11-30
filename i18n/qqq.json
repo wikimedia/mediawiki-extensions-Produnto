@@ -75,6 +75,8 @@
 	"produnto-dashboard-revert-to-this": "Button label to prepare a revert",
 	"produnto-dashboard-new-deployment": "Menu item label for the user's proposed new state",
 	"produnto-dashboard-active": "Wrapper for the menu item label relating to the current state of the wiki. Parameters: $1 - the menu item label.",
+	"produnto-dashboard-deployment-label": "Menu item label for a past deployment.\n\nParameters:\n* $1 - date and time of the deployment\n* $2 - name of the user who deployed it",
+	"produnto-dashboard-not-deployed": "Package version menu item for not deploying the package",
 	"produnto-dashboard-byline": "A line of text to credit the author when no license was specified. Parameters:\n* $1 - a comma-separated list of authors.\n* $2 - the number of authors in the list.",
 	"produnto-dashboard-byline-license": "A line of text to credit the author with a specified license. Parameters:\n* $1 - a comma-separated list of authors.\n* $2 - the number of authors in the list.\n* $3 - the license.",
 	"produnto-dashboard-homepage": "Link label",

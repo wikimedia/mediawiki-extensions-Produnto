@@ -143,7 +143,7 @@ module.exports = defineComponent( {
 			for ( const dp of props.deployments ) {
 				const dateTime = formatTimeAndDate( new Date( dp.timestamp ) );
 				const item = {
-					label: `${ dateTime } — ${ dp.userText }`,
+					label: mw.msg( 'produnto-dashboard-deployment-label', dateTime, dp.userText ),
 					description: dp.summary,
 					value: dp.id,
 				};
