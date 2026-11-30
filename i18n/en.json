@@ -80,6 +80,7 @@
 	"produnto-dashboard-docs": "Documentation",
 	"produnto-dashboard-issues": "Issues",
 	"produnto-dashboard-browse": "Browse",
+	"produnto-dashboard-loading": "Loading",
 	"produnto-dashboard-init-error": "Error loading packages: $1",
 	"produnto-dashboard-reload": "Reload",
 	"produnto-dashboard-revert-summary": "Revert to deployment as of $1",

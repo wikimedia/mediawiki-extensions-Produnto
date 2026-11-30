@@ -43,6 +43,7 @@ class SpecialProduntoPackages extends SpecialPage {
 			'wgProduntoPackagesTitle' => $this->getConfig()->get( 'ProduntoPackagesTitle' ),
 		] );
 
+		$loadingLabel = $this->msg( 'produnto-dashboard-loading' )->escaped();
 		$out->addHTML(
 			<<<HTML
 <div id="ext-produnto-dashboard-vue-root" class="ext-produnto-dashboard-vue-app">
@@ -50,7 +51,7 @@ class SpecialProduntoPackages extends SpecialPage {
     <div class="cdx-progress-indicator__indicator">
       <progress
         class="cdx-progress-indicator__indicator__progress"
-        aria-label="ProgressIndicator label"
+        aria-label="{$loadingLabel}"
       ></progress>
     </div>
   </div>

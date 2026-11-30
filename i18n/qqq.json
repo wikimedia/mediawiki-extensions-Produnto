@@ -82,6 +82,7 @@
 	"produnto-dashboard-docs": "Link label",
 	"produnto-dashboard-issues": "Link label",
 	"produnto-dashboard-browse": "Link label",
+	"produnto-dashboard-loading": "Progress spinner label on Special:ProduntoPackages, required for accessibility",
 	"produnto-dashboard-init-error": "Error message shown on Special:ProduntoPackages instead of the whole page contents when the package data cannot be loaded.\n\nParameters:\n* $1 - error message, not localised",
 	"produnto-dashboard-reload": "Button label",
 	"produnto-dashboard-revert-summary": "Automatically supplied edit summary when performing a revert. The user can edit it. Parameters:\n* $1 - the date and time of the version the user is reverting to.",

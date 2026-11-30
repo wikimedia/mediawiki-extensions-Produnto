@@ -25,6 +25,7 @@ class ProduntoSandboxPage extends SpecialPage {
 		$out->addElement( 'noscript', [],
 			$this->msg( 'produnto-javascript-required' )->text()
 		);
+		$loadingLabel = $this->msg( 'produnto-sandbox-loading' )->escaped();
 		$out->addHTML(
 			<<<HTML
 <div id="ext-produnto-sandbox-vue-root" class="ext-produnto-sandbox-vue-app">
@@ -32,7 +33,7 @@ class ProduntoSandboxPage extends SpecialPage {
     <div class="cdx-progress-indicator__indicator">
       <progress
         class="cdx-progress-indicator__indicator__progress"
-        aria-label="ProgressIndicator label"
+        aria-label="{$loadingLabel}"
       ></progress>
     </div>
   </div>
