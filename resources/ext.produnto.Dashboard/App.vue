@@ -53,7 +53,7 @@
 
 <script>
 
-const { computed, defineComponent, reactive, ref, useId } = require( 'vue' );
+const { computed, defineComponent, ref, useId } = require( 'vue' );
 const PackageList = require( './PackageList.vue' );
 const DeploymentBox = require( './DeploymentBox.vue' );
 const MessageList = require( './MessageList.vue' );
@@ -149,7 +149,7 @@ module.exports = defineComponent( {
 		} );
 
 		// Storage for the new deployment
-		const newVersions = reactive( {} );
+		const newVersions = ref( null );
 
 		const isChanged = computed( () => {
 			if ( !newVersions.value ) {
