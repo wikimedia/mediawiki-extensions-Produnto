@@ -101,7 +101,7 @@ class Client {
 	 * Validate a set of packages for deployment
 	 *
 	 * @param {Object.<string,string>} packages Package versions by name, absent for undeployed
-	 * @return {Promise<Object.<string,string[]>>|null}>} Errors by package name,
+	 * @return {Promise<Object.<string,string[]>|null>} Errors by package name,
 	 *   or null if the request was aborted.
 	 */
 	async validate( packages ) {
@@ -157,7 +157,7 @@ class Client {
 	 * @param {Object.<string,string>} newPackages New package versions by name
 	 * @param {string} summary
 	 * @param {boolean} ignoreWarnings
-	 * @return {PatchResult|null}
+	 * @return {Promise<PatchResult|null>}
 	 */
 	async patch( oldPackages, newPackages, summary, ignoreWarnings ) {
 		if ( this.deployPending ) {
