@@ -112,11 +112,7 @@ module.exports = defineComponent( {
 		const selectedSummary = computed(
 			() => selectedDeployment.value ? selectedDeployment.value.summary : '' );
 
-		const NS_MEDIAWIKI = 8;
-		const packagesJsonTitleConfig = mw.config.get( 'wgProduntoPackagesTitle' );
-		const packagesJsonTitle = packagesJsonTitleConfig ?
-			new mw.Title( packagesJsonTitleConfig ) :
-			mw.Title.makeTitle( NS_MEDIAWIKI, 'Packages.json' );
+		const packagesJsonTitle = new mw.Title( mw.config.get( 'wgProduntoPackagesTitle' ) );
 
 		const selectedDiffUrl = computed( () => {
 			const dpt = selectedDeployment.value;

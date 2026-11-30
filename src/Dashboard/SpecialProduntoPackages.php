@@ -40,7 +40,8 @@ class SpecialProduntoPackages extends SpecialPage {
 		);
 
 		$out->addJsConfigVars( [
-			'wgProduntoPackagesTitle' => $this->getConfig()->get( 'ProduntoPackagesTitle' ),
+			'wgProduntoPackagesTitle' => $this->getConfig()->get( 'ProduntoPackagesTitle' ) ??
+				'MediaWiki:Packages.json',
 		] );
 
 		$loadingLabel = $this->msg( 'produnto-dashboard-loading' )->escaped();
