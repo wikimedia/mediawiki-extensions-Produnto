@@ -8,7 +8,7 @@ use SplFileInfo;
 class LocalFileCollection implements FileCollection {
 	private array $cache = [];
 
-	public function __construct( private string $path ) {
+	public function __construct( private readonly string $path ) {
 	}
 
 	/** @inheritDoc */

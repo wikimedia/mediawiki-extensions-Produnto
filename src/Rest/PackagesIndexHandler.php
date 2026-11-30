@@ -8,13 +8,13 @@ use MediaWiki\Permissions\PermissionManager;
 use MediaWiki\Rest\Handler;
 
 class PackagesIndexHandler extends Handler {
-	private int $partitionSize;
+	private readonly int $partitionSize;
 	private ?array $partitions = null;
 
 	public function __construct(
 		Config $config,
-		private ProduntoStore $store,
-		private PermissionManager $permissionManager,
+		private readonly ProduntoStore $store,
+		private readonly PermissionManager $permissionManager,
 	) {
 		$this->partitionSize = $config->get( 'ProduntoApiBatchSizes' )['packages'];
 	}

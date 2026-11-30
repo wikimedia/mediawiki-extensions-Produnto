@@ -11,7 +11,7 @@ use MediaWiki\JobQueue\JobSpecification;
 class FetchJob extends Job {
 	public const string TYPE = 'ProduntoFetch';
 
-	private int $packageId;
+	private readonly int $packageId;
 
 	public function __construct(
 		array $params,

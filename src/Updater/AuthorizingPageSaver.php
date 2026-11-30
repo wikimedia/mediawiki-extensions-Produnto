@@ -27,11 +27,11 @@ class AuthorizingPageSaver {
 	private bool $ignoreWarnings = false;
 
 	public function __construct(
-		private PageStore $pageStore,
-		private PageUpdaterFactory $pageUpdaterFactory,
-		private Updater $updater,
-		private PackageProtectionStore $packageProtection,
-		private Authority $authority,
+		private readonly PageStore $pageStore,
+		private readonly PageUpdaterFactory $pageUpdaterFactory,
+		private readonly Updater $updater,
+		private readonly PackageProtectionStore $packageProtection,
+		private readonly Authority $authority,
 	) {
 	}
 

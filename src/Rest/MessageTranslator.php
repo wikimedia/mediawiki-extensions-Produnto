@@ -33,7 +33,7 @@ class MessageTranslator {
 		MessageFormatterFactory $formatterFactory,
 		bool $useUserLang,
 		bool $useBcp47,
-		private array $paramInterpretations = []
+		private readonly array $paramInterpretations = []
 	) {
 		$langCodes = [
 			$contLang->getCode(),

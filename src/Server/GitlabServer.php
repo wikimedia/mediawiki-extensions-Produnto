@@ -18,10 +18,10 @@ use ZipArchive;
  * Client for a single GitLab server
  */
 class GitlabServer extends GitServer {
-	private string $url;
-	private array $projectPrefixes;
-	private ?string $proxy;
-	private float|int $maxFileSize;
+	private readonly string $url;
+	private readonly array $projectPrefixes;
+	private readonly ?string $proxy;
+	private readonly float|int $maxFileSize;
 	private ?array $webhookIps = null;
 
 	/**

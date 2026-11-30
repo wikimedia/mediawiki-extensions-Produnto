@@ -5,7 +5,7 @@ namespace MediaWiki\Extension\Produnto\Manifest;
 use MediaWiki\Extension\Produnto\Store\PackageBuilder;
 
 class ProduntoJsonManifest implements Manifest {
-	public function __construct( private \stdClass $data ) {
+	public function __construct( private readonly \stdClass $data ) {
 	}
 
 	/** @inheritDoc */

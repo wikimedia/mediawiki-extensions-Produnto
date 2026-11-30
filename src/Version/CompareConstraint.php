@@ -7,9 +7,9 @@ namespace MediaWiki\Extension\Produnto\Version;
  */
 class CompareConstraint implements Constraint {
 	public function __construct(
-		private string $op,
-		private Version $required,
-		private bool $noUpgrade
+		private readonly string $op,
+		private readonly Version $required,
+		private readonly bool $noUpgrade
 	) {
 	}
 

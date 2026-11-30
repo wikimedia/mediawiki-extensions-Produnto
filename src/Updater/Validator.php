@@ -12,11 +12,11 @@ use MediaWiki\HookContainer\HookContainer;
 use stdClass;
 
 class Validator {
-	private UpdateStatus $status;
+	private readonly UpdateStatus $status;
 	/** @var array<string,PackageAccess> */
 	private array $packages;
-	private ConstraintParser $constraintParser;
-	private VersionParser $versionParser;
+	private readonly ConstraintParser $constraintParser;
+	private readonly VersionParser $versionParser;
 
 	/**
 	 * @param ProduntoStore $store
@@ -25,9 +25,9 @@ class Validator {
 	 *    anything else, the status will have a suitable error.
 	 */
 	public function __construct(
-		private ProduntoStore $store,
-		private HookContainer $hookContainer,
-		private mixed $data
+		private readonly ProduntoStore $store,
+		private readonly HookContainer $hookContainer,
+		private readonly mixed $data
 	) {
 		$this->status = new UpdateStatus;
 		$this->versionParser = new VersionParser();

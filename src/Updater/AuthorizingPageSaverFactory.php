@@ -9,10 +9,10 @@ use MediaWiki\Storage\PageUpdaterFactory;
 
 class AuthorizingPageSaverFactory {
 	public function __construct(
-		private PageStore $pageStore,
-		private PageUpdaterFactory $pageUpdaterFactory,
-		private PackageProtectionStore $packageProtection,
-		private Updater $updater,
+		private readonly PageStore $pageStore,
+		private readonly PageUpdaterFactory $pageUpdaterFactory,
+		private readonly PackageProtectionStore $packageProtection,
+		private readonly Updater $updater,
 	) {
 	}
 

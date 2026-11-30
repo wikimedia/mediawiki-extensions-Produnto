@@ -28,11 +28,11 @@ class PackageBuilder {
 	private bool $propsDirty = false;
 
 	public function __construct(
-		private TextStore $textStore,
-		private FileAccess $fileAccess,
-		private NameStore $nameStore,
-		private IDatabase $dbw,
-		private RepoLinker $repoLinker,
+		private readonly TextStore $textStore,
+		private readonly FileAccess $fileAccess,
+		private readonly NameStore $nameStore,
+		private readonly IDatabase $dbw,
+		private readonly RepoLinker $repoLinker,
 	) {
 	}
 

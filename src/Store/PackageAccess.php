@@ -9,8 +9,8 @@ class PackageAccess extends PackageMetaAccess implements FileCollection {
 	public const README_PATHS = [ 'README.wiki', 'README.md' ];
 
 	public function __construct(
-		private FileAccess $fileAccess,
-		private int $id,
+		private readonly FileAccess $fileAccess,
+		private readonly int $id,
 		string $name,
 		string $version,
 		string $upstreamRef,

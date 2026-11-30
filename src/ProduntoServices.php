@@ -16,7 +16,7 @@ use MediaWiki\MediaWikiServices;
 use Wikimedia\Services\ServiceContainer;
 
 class ProduntoServices {
-	private ServiceContainer $services;
+	private readonly ServiceContainer $services;
 
 	public function __construct(
 		?ServiceContainer $services = null

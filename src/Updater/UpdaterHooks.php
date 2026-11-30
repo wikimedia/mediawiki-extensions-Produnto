@@ -17,7 +17,7 @@ class UpdaterHooks implements
 	JsonValidateSaveHook,
 	PageSaveCompleteHook
 {
-	private LoggerInterface $logger;
+	private readonly LoggerInterface $logger;
 
 	public function __construct(
 		private readonly Updater $updater,

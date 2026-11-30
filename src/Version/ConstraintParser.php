@@ -11,7 +11,7 @@ class ConstraintParser {
 	private array $cache = [];
 
 	public function __construct(
-		private VersionParser $versionParser
+		private readonly VersionParser $versionParser
 	) {
 	}
 

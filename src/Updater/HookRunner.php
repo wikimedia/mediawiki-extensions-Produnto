@@ -6,7 +6,7 @@ use MediaWiki\HookContainer\HookContainer;
 
 class HookRunner implements ProduntoPlatformVersionsHook {
 
-	public function __construct( private HookContainer $hookContainer ) {
+	public function __construct( private readonly HookContainer $hookContainer ) {
 	}
 
 	public function onProduntoPlatformVersions( array &$versions ): void {

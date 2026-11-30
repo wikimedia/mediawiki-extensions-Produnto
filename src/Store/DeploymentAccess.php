@@ -23,8 +23,8 @@ class DeploymentAccess {
 		private readonly FileAccess $fileAccess,
 		private readonly IReadableDatabase $db,
 		private readonly int $id,
-		private string $controlWikiId,
-		private int $controlRevId,
+		private readonly string $controlWikiId,
+		private readonly int $controlRevId,
 		private ?array $dataItems = null,
 		private ?array $packages = null
 	) {

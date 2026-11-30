@@ -22,11 +22,11 @@ use Wikimedia\Rdbms\IDBAccessObject;
  * Purge or invalidate caches following a deployment
  */
 class UpdateJob extends Job {
-	private int $updateRowsPerJob;
-	private int $linkTargetBatchSize;
-	private int $jobBatchSize;
-	private int $purgeBatchSize;
-	private bool $isCdnEnabled;
+	private readonly int $updateRowsPerJob;
+	private readonly int $linkTargetBatchSize;
+	private readonly int $jobBatchSize;
+	private readonly int $purgeBatchSize;
+	private readonly bool $isCdnEnabled;
 
 	/** @var JobSpecification[] Pending jobs to be pushed */
 	private array $jobs = [];

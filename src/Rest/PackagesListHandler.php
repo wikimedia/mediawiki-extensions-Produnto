@@ -14,17 +14,17 @@ use Wikimedia\ParamValidator\ParamValidator;
 class PackagesListHandler extends Handler {
 	use Handler\Helper\RestStatusTrait;
 
-	private int $partitionSize;
+	private readonly int $partitionSize;
 
 	/** @var array<int,int>|null */
 	private ?array $packageStates = null;
 
 	public function __construct(
 		Config $config,
-		private ProduntoStore $store,
-		private PermissionManager $permissionManager,
-		private Language $contLang,
-		private MessageFormatterFactory $formatterFactory,
+		private readonly ProduntoStore $store,
+		private readonly PermissionManager $permissionManager,
+		private readonly Language $contLang,
+		private readonly MessageFormatterFactory $formatterFactory,
 	) {
 		$this->partitionSize = $config->get( 'ProduntoApiBatchSizes' )['packages'];
 	}

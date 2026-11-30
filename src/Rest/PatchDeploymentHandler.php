@@ -18,9 +18,9 @@ class PatchDeploymentHandler extends Handler {
 	use TokenAwareHandlerTrait;
 
 	public function __construct(
-		private Language $contLang,
-		private MessageFormatterFactory $formatterFactory,
-		private AuthorizingPageSaverFactory $pageSaverFactory,
+		private readonly Language $contLang,
+		private readonly MessageFormatterFactory $formatterFactory,
+		private readonly AuthorizingPageSaverFactory $pageSaverFactory,
 	) {
 	}
 

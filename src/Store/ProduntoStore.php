@@ -28,9 +28,9 @@ class ProduntoStore {
 		'ppv_props',
 	];
 
-	private TextStore $textStore;
-	private MapCacheLRU $textCache;
-	private NameStore $nameStore;
+	private readonly TextStore $textStore;
+	private readonly MapCacheLRU $textCache;
+	private readonly NameStore $nameStore;
 
 	public function __construct(
 		private readonly IConnectionProvider $dbProvider,

@@ -14,17 +14,17 @@ class SandboxAccess implements Loader {
 	/**
 	 * @var array<string,array<string,string>>
 	 */
-	private array $hashesByPackagePath;
+	private readonly array $hashesByPackagePath;
 
 	/**
 	 * @var array<string,string>
 	 */
-	private array $texts;
+	private readonly array $texts;
 
 	/**
 	 * @var array<string,array{string,string}>
 	 */
-	private array $modules;
+	private readonly array $modules;
 
 	/**
 	 * @param FileAccess $fileAccess

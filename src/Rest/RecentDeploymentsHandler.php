@@ -13,9 +13,9 @@ class RecentDeploymentsHandler extends Handler {
 	private int|null|false $activeId = false;
 
 	public function __construct(
-		private ProduntoStore $store,
-		private PermissionManager $permissionManager,
-		private IConnectionProvider $dbProvider
+		private readonly ProduntoStore $store,
+		private readonly PermissionManager $permissionManager,
+		private readonly IConnectionProvider $dbProvider
 	) {
 	}
 

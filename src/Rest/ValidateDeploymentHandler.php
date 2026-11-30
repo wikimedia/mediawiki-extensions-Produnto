@@ -10,9 +10,9 @@ use Wikimedia\Message\MessageValue;
 
 class ValidateDeploymentHandler extends Handler {
 	public function __construct(
-		private Updater $updater,
-		private Language $contLang,
-		private MessageFormatterFactory $formatterFactory,
+		private readonly Updater $updater,
+		private readonly Language $contLang,
+		private readonly MessageFormatterFactory $formatterFactory,
 	) {
 	}
 

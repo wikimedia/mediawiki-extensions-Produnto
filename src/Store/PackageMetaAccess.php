@@ -11,13 +11,13 @@ use Wikimedia\JsonCodec\JsonCodec;
  */
 class PackageMetaAccess {
 	public function __construct(
-		private string $name,
-		private string $version,
-		private string $upstreamRef,
-		private string $fetchedUrl,
-		private array $props,
-		private int $state,
-		private ?string $error
+		private readonly string $name,
+		private readonly string $version,
+		private readonly string $upstreamRef,
+		private readonly string $fetchedUrl,
+		private readonly array $props,
+		private readonly int $state,
+		private readonly ?string $error
 	) {
 	}
 

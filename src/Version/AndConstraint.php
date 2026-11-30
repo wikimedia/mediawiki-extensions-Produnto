@@ -10,7 +10,7 @@ class AndConstraint implements Constraint {
 	 * @param Constraint[] $constraints
 	 */
 	public function __construct(
-		private array $constraints
+		private readonly array $constraints
 	) {
 	}
 
