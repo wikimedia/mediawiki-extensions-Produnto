@@ -3,11 +3,13 @@
 namespace MediaWiki\Extension\Produnto\Tests\Integration\Updater;
 
 use MediaWiki\Config\HashConfig;
+use MediaWiki\Deferred\LinksUpdate\TemplateLinksTable;
 use MediaWiki\Extension\Produnto\ProduntoServices;
 use MediaWiki\Extension\Produnto\Store\DeploymentAccess;
 use MediaWiki\Extension\Produnto\Store\PackageAccess;
 use MediaWiki\Extension\Produnto\Store\ProduntoStore;
 use MediaWiki\Extension\Produnto\Store\SimpleFileAccess;
+use MediaWiki\Extension\Produnto\Tests\Integration\ValidateDomainDbProvider;
 use MediaWiki\Extension\Produnto\Updater\UpdateJob;
 use MediaWiki\JobQueue\JobQueueGroup;
 use MediaWiki\JobQueue\JobSpecification;
@@ -408,7 +410,10 @@ class UpdateJobTest extends \MediaWikiIntegrationTestCase {
 			],
 			$store,
 			$produntoServices->getRepoLinker(),
-			$services->getConnectionProvider(),
+			new ValidateDomainDbProvider(
+				$services->getConnectionProvider(),
+				TemplateLinksTable::VIRTUAL_DOMAIN
+			),
 			$jqg,
 			$config
 		);

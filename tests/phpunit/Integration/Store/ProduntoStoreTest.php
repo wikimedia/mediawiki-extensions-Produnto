@@ -3,6 +3,7 @@
 namespace MediaWiki\Extension\Produnto\Tests\Integration\Store;
 
 use MediaWiki\Extension\Produnto\Store\ProduntoStore;
+use MediaWiki\Extension\Produnto\Tests\Integration\ValidateDomainDbProvider;
 
 /**
  * @covers \MediaWiki\Extension\Produnto\Store\ProduntoStore
