@@ -30,7 +30,7 @@ class FetchJob extends Job {
 	}
 
 	/** @inheritDoc */
-	public function run() {
+	public function run(): bool {
 		return $this->fetcher->fetchSuspended( $this->packageId );
 	}
 }

@@ -9,7 +9,7 @@ class ProduntoJsonManifest implements Manifest {
 	}
 
 	/** @inheritDoc */
-	public function populateProps( PackageBuilder $builder ) {
+	public function populateProps( PackageBuilder $builder ): void {
 		if ( isset( $this->data->url ) ) {
 			$builder->homepageUrl( $this->data->url );
 		}

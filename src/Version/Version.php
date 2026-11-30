@@ -14,14 +14,14 @@ class Version {
 	 * Set the revision number, which is the last number in the string after a
 	 * hyphen.
 	 */
-	public function setRevision( int $rev ) {
+	public function setRevision( int $rev ): void {
 		$this->revision = $rev;
 	}
 
 	/**
 	 * Add a numeric component to the version
 	 */
-	public function addNumber( int $num ) {
+	public function addNumber( int $num ): void {
 		$this->parts[] = $num + ( $this->delta ?? 0 );
 		$this->delta = null;
 	}
@@ -30,7 +30,7 @@ class Version {
 	 * Set an offset to be used for the next numeric component. This is used for
 	 * stability tokens so that e.g. 1.0alpha5 sorts before 1.0.0.
 	 */
-	public function setDelta( int|float $delta ) {
+	public function setDelta( int|float $delta ): void {
 		$this->delta = $delta;
 	}
 
@@ -39,7 +39,7 @@ class Version {
 	 * we follow LuaRocks in treating it like "1.0alpha0", as if there were a
 	 * zero at the end. Adjust the numeric parts for this.
 	 */
-	private function flushDelta() {
+	private function flushDelta(): void {
 		if ( $this->delta !== null ) {
 			$this->addNumber( 0 );
 		}

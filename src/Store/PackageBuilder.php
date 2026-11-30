@@ -188,10 +188,8 @@ class PackageBuilder {
 
 	/**
 	 * Set a named property
-	 * @param string $name
-	 * @param mixed $value
 	 */
-	private function setProperty( string $name, $value ): self {
+	private function setProperty( string $name, mixed $value ): self {
 		if ( !array_key_exists( $name, $this->props ) || $this->props[$name] !== $value ) {
 			$this->props[$name] = $value;
 			$this->propsDirty = true;
@@ -201,12 +199,8 @@ class PackageBuilder {
 
 	/**
 	 * Set a subproperty
-	 *
-	 * @param string $name
-	 * @param string $subname
-	 * @param mixed $value
 	 */
-	private function setSubProperty( string $name, string $subname, $value ): self {
+	private function setSubProperty( string $name, string $subname, mixed $value ): self {
 		if ( !array_key_exists( $name, $this->props )
 			|| !array_key_exists( $subname, $this->props[$name] )
 			|| $this->props[$name][$subname] !== $value
@@ -383,7 +377,7 @@ class PackageBuilder {
 	/**
 	 * Throw an exception if the produnto_package_version row has been inserted.
 	 */
-	private function assertNotInserted( string $func ) {
+	private function assertNotInserted( string $func ): void {
 		if ( $this->id !== null ) {
 			throw new LogicException(
 				"Can't call $func after the produnto_package_version row has been inserted" );
@@ -393,7 +387,7 @@ class PackageBuilder {
 	/**
 	 * Throw an exception if the produnto_package_version row has not been inserted.
 	 */
-	private function assertInserted( string $func ) {
+	private function assertInserted( string $func ): void {
 		if ( $this->id === null ) {
 			throw new LogicException(
 				"Can't call $func before the produnto_package_version row has been inserted" );

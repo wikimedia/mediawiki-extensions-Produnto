@@ -11,7 +11,7 @@ interface Manifest {
 	/**
 	 * Copy package properties from the manifest to the PackageBuilder
 	 */
-	public function populateProps( PackageBuilder $builder );
+	public function populateProps( PackageBuilder $builder ): void;
 
 	public function getModules(): array;
 }

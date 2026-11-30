@@ -126,10 +126,9 @@ class ProduntoStore {
 	 * Load several recent deployments, and load the associated package metadata in
 	 * a batch.
 	 *
-	 * @param int $limit
 	 * @return DeploymentAccess[]
 	 */
-	public function getRecentDeployments( int $limit = 10 ) {
+	public function getRecentDeployments( int $limit = 10 ): array {
 		$db = $this->getDbFromRecency( IDBAccessObject::READ_NORMAL );
 		$fileAccess = $this->getFileAccess( IDBAccessObject::READ_NORMAL );
 		$deploymentRows = $db->newSelectQueryBuilder()
@@ -252,7 +251,7 @@ class ProduntoStore {
 	 * @param int $id
 	 * @param int $recency One of the READ_xxx constants
 	 */
-	public function getPackageById( $id, $recency = IDBAccessObject::READ_NORMAL ): ?PackageAccess {
+	public function getPackageById( int $id, int $recency = IDBAccessObject::READ_NORMAL ): ?PackageAccess {
 		$db = $this->getDbFromRecency( $recency );
 		$row = $db->newSelectQueryBuilder()
 			->select( [ 'pp_name', 'ppv_version' ] )
@@ -372,11 +371,9 @@ class ProduntoStore {
 	/**
 	 * Get the state of every package within the given closed range of IDs
 	 *
-	 * @param int $startId
-	 * @param int $endId
 	 * @return array<int,int>
 	 */
-	public function getPackageStatesFromIdRange( $startId, $endId ) {
+	public function getPackageStatesFromIdRange( int $startId, int $endId ): array {
 		$db = $this->getDbFromRecency( IDBAccessObject::READ_NORMAL );
 		$res = $db->newSelectQueryBuilder()
 			->select( [ 'ppv_id', 'ppv_state' ] )

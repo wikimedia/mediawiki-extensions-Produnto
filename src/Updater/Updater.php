@@ -18,7 +18,7 @@ use stdClass;
  */
 class Updater {
 	/** @var array<string,UpdateStatus> */
-	private $validationResults = [];
+	private array $validationResults = [];
 	private ?TitleValue $packagesTitle = null;
 
 	public function __construct(
@@ -79,7 +79,7 @@ class Updater {
 	 * @param stdClass $data The JSON package data, used as a key
 	 * @param UpdateStatus $status
 	 */
-	public function saveValidationResult( stdClass $data, UpdateStatus $status ) {
+	public function saveValidationResult( stdClass $data, UpdateStatus $status ): void {
 		$hash = json_encode( $data );
 		$this->validationResults[$hash] = $status;
 	}

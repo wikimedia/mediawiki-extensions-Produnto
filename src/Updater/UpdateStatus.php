@@ -13,7 +13,7 @@ use stdClass;
  */
 class UpdateStatus extends StatusValue {
 	/** @var PackageAccess[] */
-	private $packages = [];
+	private array $packages = [];
 	/** @var array<string,array{int,string}>|null */
 	private ?array $modules = null;
 	private ?DeploymentAccess $deployment = null;
@@ -23,7 +23,7 @@ class UpdateStatus extends StatusValue {
 	/**
 	 * Add a validated package
 	 */
-	public function addPackage( PackageAccess $package ) {
+	public function addPackage( PackageAccess $package ): void {
 		$this->packages[] = $package;
 	}
 
@@ -32,7 +32,7 @@ class UpdateStatus extends StatusValue {
 	 *
 	 * @return PackageAccess[]
 	 */
-	public function getPackages() {
+	public function getPackages(): array {
 		return $this->packages;
 	}
 
@@ -41,23 +41,23 @@ class UpdateStatus extends StatusValue {
 	 *   modules where the key is the module name and the value is a list of
 	 *   package version ID and the path inside the package.
 	 */
-	public function setModules( $modules ) {
+	public function setModules( array $modules ): void {
 		$this->modules = $modules;
 	}
 
 	/**
-	 * @return array<string,array{int,string}> An associative array of
+	 * @return array<string,array{int,string}>|null An associative array of
 	 *    modules where the key is the module name and the value is a list of
 	 *    package version ID and the path inside the package.
 	 */
-	public function getModules() {
+	public function getModules(): ?array {
 		return $this->modules;
 	}
 
 	/**
 	 * Store the deployment. This is called after the validated package set is deployed.
 	 */
-	public function setDeployment( DeploymentAccess $deployment ) {
+	public function setDeployment( DeploymentAccess $deployment ): void {
 		$this->deployment = $deployment;
 	}
 
@@ -78,7 +78,7 @@ class UpdateStatus extends StatusValue {
 	/**
 	 * Set the package name to version map which is used to generate content for the page
 	 */
-	public function setData( stdClass $data ) {
+	public function setData( stdClass $data ): void {
 		$this->data = $data;
 	}
 
@@ -94,7 +94,7 @@ class UpdateStatus extends StatusValue {
 	/**
 	 * Set the MediaWiki:Packages.json revision
 	 */
-	public function setRevision( RevisionRecord $revision ) {
+	public function setRevision( RevisionRecord $revision ): void {
 		$this->revision = $revision;
 	}
 

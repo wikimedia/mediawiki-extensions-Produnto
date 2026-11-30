@@ -20,12 +20,9 @@ require_once "$IP/maintenance/Maintenance.php";
 // @codeCoverageIgnoreEnd
 
 class Fetch extends Maintenance {
-	/** @var Fetcher */
-	private $fetcher;
-	/** @var FormatterFactory */
-	private $formatterFactory;
-	/** @var ServerContainer */
-	private $serverContainer;
+	private Fetcher $fetcher;
+	private FormatterFactory $formatterFactory;
+	private ServerContainer $serverContainer;
 
 	public function __construct() {
 		parent::__construct();
@@ -71,7 +68,7 @@ class Fetch extends Maintenance {
 		}
 	}
 
-	private function initServices() {
+	private function initServices(): void {
 		$services = $this->getServiceContainer();
 		$prodSvc = new ProduntoServices( $services );
 		$this->fetcher = $prodSvc->getFetcher();
@@ -79,14 +76,7 @@ class Fetch extends Maintenance {
 		$this->formatterFactory = $services->getFormatterFactory();
 	}
 
-	/**
-	 * @param string $name
-	 * @param string $url
-	 * @param string $version
-	 * @param string $ref
-	 * @return bool
-	 */
-	private function fetchAsync( $name, $url, $version, $ref ) {
+	private function fetchAsync( string $name, string $url, string $version, string $ref ): bool {
 		try {
 			$this->fetcher->asyncFetch( $name, $url, $version, $ref );
 			$this->output( "Fetch queued\n" );
@@ -97,14 +87,7 @@ class Fetch extends Maintenance {
 		return true;
 	}
 
-	/**
-	 * @param string $name
-	 * @param string $url
-	 * @param string $version
-	 * @param string $ref
-	 * @return bool
-	 */
-	private function fetchSync( $name, $url, $version, $ref ) {
+	private function fetchSync( string $name, string $url, string $version, string $ref ): bool {
 		try {
 			$status = $this->fetcher->immediateFetch( $name, $url, $version, $ref );
 		} catch ( PackageBuilderError $e ) {

@@ -34,7 +34,7 @@ class TreeView {
 	 *   wrap the label and return the HTML.
 	 * @return $this
 	 */
-	public function leafLinker( $linker ) {
+	public function leafLinker( callable $linker ): self {
 		$this->leafLinker = $linker;
 		return $this;
 	}
@@ -44,7 +44,7 @@ class TreeView {
 	 *
 	 * @return string HTML
 	 */
-	public function getHtml() {
+	public function getHtml(): string {
 		$paths = $this->toRecursive( $this->paths );
 		$this->sort( $paths );
 		$html = '';
@@ -78,7 +78,7 @@ class TreeView {
 	/**
 	 * Sort a recursive array
 	 */
-	private function sort( array &$paths ) {
+	private function sort( array &$paths ): void {
 		foreach ( $paths as &$child ) {
 			if ( is_array( $child ) ) {
 				$this->sort( $child );
@@ -90,7 +90,7 @@ class TreeView {
 	/**
 	 * Recursively render a directory
 	 */
-	private function doPath( string &$html, string $basePath, array $curPaths, int $indent ) {
+	private function doPath( string &$html, string $basePath, array $curPaths, int $indent ): void {
 		$indentPx = $indent * 16;
 		foreach ( $curPaths as $component => $children ) {
 			$fullPath = $basePath === '' ? $component : $basePath . '/' . $component;

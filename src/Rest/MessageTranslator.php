@@ -55,7 +55,7 @@ class MessageTranslator {
 	 * @param MessageSpecifier $message
 	 * @return array{key:string,translations:array<string,string>}
 	 */
-	public function formatMessage( MessageSpecifier $message ) {
+	public function formatMessage( MessageSpecifier $message ): array {
 		return $this->formatMessages( [ $message ] )[0];
 	}
 
@@ -65,7 +65,7 @@ class MessageTranslator {
 	 * @param MessageSpecifier[] $messages
 	 * @return array
 	 */
-	public function formatMessages( array $messages ) {
+	public function formatMessages( array $messages ): array {
 		$results = [];
 		foreach ( $messages as $message ) {
 			$translations = [];

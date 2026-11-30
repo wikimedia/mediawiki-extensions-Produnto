@@ -82,7 +82,7 @@ class VersionParser {
 	 *
 	 * @return array[]
 	 */
-	public static function getJsConfig() {
+	public static function getJsConfig(): array {
 		return [ 'deltas' => self::DELTAS ];
 	}
 }

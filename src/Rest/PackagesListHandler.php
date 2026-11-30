@@ -111,7 +111,7 @@ class PackagesListHandler extends Handler {
 	 *
 	 * @return array{int,int}
 	 */
-	private function getPartition() {
+	private function getPartition(): array {
 		$params = $this->getValidatedParams();
 		$partition = $params['partition'];
 		$startId = $partition * $this->partitionSize;
