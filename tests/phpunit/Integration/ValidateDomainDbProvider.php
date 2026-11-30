@@ -1,21 +1,24 @@
 <?php
 
-namespace MediaWiki\Extension\Produnto\Tests\Integration\Store;
+namespace MediaWiki\Extension\Produnto\Tests\Integration;
 
 use Wikimedia\Rdbms\IConnectionProvider;
 use Wikimedia\Rdbms\IDatabase;
 use Wikimedia\Rdbms\IReadableDatabase;
 
 class ValidateDomainDbProvider implements IConnectionProvider {
-	public function __construct( private ?IConnectionProvider $provider ) {
+	public function __construct(
+		private ?IConnectionProvider $provider,
+		private string $expectedDomain = 'virtual-produnto',
+	) {
 	}
 
 	/**
 	 * @param string|false $domain
 	 */
 	private function validateDomain( $domain ) {
-		if ( $domain !== 'virtual-produnto' ) {
-			throw new \InvalidArgumentException( 'Domain is not virtual-produnto' );
+		if ( $domain !== $this->expectedDomain ) {
+			throw new \InvalidArgumentException( "Domain is not {$this->expectedDomain}" );
 		}
 	}
 
@@ -34,11 +37,11 @@ class ValidateDomainDbProvider implements IConnectionProvider {
 
 	/** @inheritDoc */
 	public function commitAndWaitForReplication( $fname, $ticket, array $opts = [] ) {
-		return $this->commitAndWaitForReplication( $fname, $ticket, $opts );
+		return $this->provider->commitAndWaitForReplication( $fname, $ticket, $opts );
 	}
 
 	/** @inheritDoc */
 	public function getEmptyTransactionTicket( $fname ) {
-		return $this->getEmptyTransactionTicket( $fname );
+		return $this->provider->getEmptyTransactionTicket( $fname );
 	}
 }

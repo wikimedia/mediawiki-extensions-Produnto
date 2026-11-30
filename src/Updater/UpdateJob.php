@@ -4,6 +4,7 @@ namespace MediaWiki\Extension\Produnto\Updater;
 
 use Generator;
 use MediaWiki\Config\Config;
+use MediaWiki\Deferred\LinksUpdate\TemplateLinksTable;
 use MediaWiki\Extension\Produnto\RepoViewer\RepoLinker;
 use MediaWiki\Extension\Produnto\Store\DeploymentAccess;
 use MediaWiki\Extension\Produnto\Store\PackageAccess;
@@ -214,7 +215,7 @@ class UpdateJob extends Job {
 	 * @return Generator<array<int,array{int,string}>>
 	 */
 	private function getBacklinkChunks( array $linkTargets ) {
-		$db = $this->dbProvider->getReplicaDatabase();
+		$db = $this->dbProvider->getReplicaDatabase( TemplateLinksTable::VIRTUAL_DOMAIN );
 
 		$data = [];
 		foreach ( $linkTargets as $linkTarget ) {
