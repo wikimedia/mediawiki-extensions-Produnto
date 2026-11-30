@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Eleassar"
+		]
+	},
+	"restriction-produnto-update": "Umestitev",
+	"produnto-protect-level": "Raven zaščite uvajanja",
+	"produnto-viewer-protected": "Ta paket je zaščiten pred spremembami uvajanja (raven: $1; $2).",
+	"produnto-update-protected": "Paket $1 je zaščiten. Za njegovo namestitev ali odstranitev potrebujete pravico »$2«."
+}
