@@ -2,14 +2,24 @@
 	"name": "Produnto",
 	"private": true,
 	"scripts": {
-		"test": "grunt test"
+		"test": "npm run test:grunt && npm run test:jest",
+		"test:grunt": "grunt test",
+		"test:jest": "jest"
 	},
 	"devDependencies": {
+		"@babel/preset-env": "7.25.4",
+		"@vue/test-utils": "2.4.6",
+		"@vue/vue3-jest": "29.2.6",
+		"@wikimedia/codex": "2.8.0",
+		"@wikimedia/mw-node-qunit": "7.2.0",
 		"eslint-config-wikimedia": "0.33.1",
 		"grunt": "1.6.3",
 		"grunt-banana-checker": "0.13.0",
 		"grunt-eslint": "26.0.0",
 		"grunt-stylelint": "0.21.0",
-		"stylelint-config-wikimedia": "0.20.0"
+		"jest": "29.7.0",
+		"jest-environment-jsdom": "29.7.0",
+		"stylelint-config-wikimedia": "0.20.0",
+		"vue": "3.5.45"
 	}
 }

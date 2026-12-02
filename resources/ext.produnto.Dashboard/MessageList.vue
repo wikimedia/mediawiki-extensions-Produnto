@@ -21,7 +21,7 @@
 const { defineComponent, toRef } = require( 'vue' );
 const { CdxCheckbox, CdxMessage, useModelWrapper } = require( './codex.js' );
 
-module.exports = defineComponent( {
+module.exports = exports = defineComponent( {
 	name: 'MessageList',
 
 	components: {

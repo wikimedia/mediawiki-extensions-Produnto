@@ -7,7 +7,8 @@ const wikimedia = require( 'eslint-config-wikimedia/flat' );
 // These were directories with `"root": true` in .eslintrc.json.
 const rootDirs = {
 	resources: [ 'resources/**' ],
-	qunit: [ 'tests/qunit/**' ]
+	qunit: [ 'tests/qunit/**' ],
+	jest: [ 'tests/jest/**' ]
 };
 
 module.exports = defineConfig( [
@@ -41,5 +42,9 @@ module.exports = defineConfig( [
 			'computed-property-spacing': 'off',
 			'no-multiple-empty-lines': 'off'
 		}
+	},
+	{
+		files: rootDirs.jest,
+		extends: [ wikimedia( 'jest' ) ]
 	}
 ] );
