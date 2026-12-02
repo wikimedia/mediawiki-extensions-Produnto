@@ -10,7 +10,7 @@ use Wikimedia\ObjectCache\HashBagOStuff;
 /**
  * @covers \MediaWiki\Extension\Produnto\Sandbox\SandboxBuilder
  */
-class SandboxBuilderTest extends \MediaWikiIntegrationTestCase {
+class SandboxBuilderTest extends \MediaWikiUnitTestCase {
 	public function testBasicCommit() {
 		$text1 = 'text1';
 		$text2 = 'text2';
