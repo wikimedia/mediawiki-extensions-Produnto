@@ -51,7 +51,7 @@ class PackageAccessTest extends \MediaWikiUnitTestCase {
 		);
 	}
 
-	private function provideGetReadmePath() {
+	public static function provideGetReadmePath() {
 		return [
 			'empty' => [ [], null ],
 			'README.md' => [ [ 'README.md' => '' ], 'README.md' ],
