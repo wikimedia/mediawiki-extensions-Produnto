@@ -109,8 +109,10 @@ module.exports = defineComponent( {
 			toRef( props, 'selected' ), emit, 'update:selected' );
 		const selectedDeployment = computed(
 			() => getDeploymentById( selectedDeploymentId.value ) );
+		const summaryText = ( dp ) => dp.summary !== null ? dp.summary : mw.msg( 'rev-deleted-comment' );
+		const userText = ( dp ) => dp.userText !== null ? dp.userText : mw.msg( 'rev-deleted-user' );
 		const selectedSummary = computed(
-			() => selectedDeployment.value ? selectedDeployment.value.summary : '' );
+			() => selectedDeployment.value ? summaryText( selectedDeployment.value ) : '' );
 
 		const packagesJsonTitle = new mw.Title( mw.config.get( 'wgProduntoPackagesTitle' ) );
 
@@ -143,8 +145,8 @@ module.exports = defineComponent( {
 			for ( const dp of props.deployments ) {
 				const dateTime = formatTimeAndDate( new Date( dp.timestamp ) );
 				const item = {
-					label: mw.msg( 'produnto-dashboard-deployment-label', dateTime, dp.userText ),
-					description: dp.summary,
+					label: mw.msg( 'produnto-dashboard-deployment-label', dateTime, userText( dp ) ),
+					description: summaryText( dp ),
 					value: dp.id,
 				};
 				if ( dp.active ) {

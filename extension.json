@@ -162,7 +162,9 @@
 				"produnto-dashboard-browse",
 				"produnto-dashboard-deploy-success",
 				"produnto-dashboard-progress",
-				"produnto-dashboard-ignore-warnings"
+				"produnto-dashboard-ignore-warnings",
+				"rev-deleted-user",
+				"rev-deleted-comment"
 			],
 			"lessMessages": [
 				"parentheses-start",

@@ -37,6 +37,7 @@ class Schema {
 			],
 			'userText' => [
 				'type' => 'string',
+				'nullable' => true,
 				'x-i18n-description' => 'rest-property-desc-produnto-deployment-user-text',
 				'description' => '',
 				'example' => 'Some user',
@@ -48,6 +49,7 @@ class Schema {
 			],
 			'summary' => [
 				'type' => 'string',
+				'nullable' => true,
 				'x-i18n-description' => 'rest-property-desc-produnto-deployment-summary',
 				'example' => 'Updated some-package from 1.0 to 2.0',
 			],
