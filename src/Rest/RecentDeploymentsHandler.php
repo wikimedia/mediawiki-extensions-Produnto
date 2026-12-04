@@ -5,6 +5,7 @@ namespace MediaWiki\Extension\Produnto\Rest;
 use MediaWiki\Extension\Produnto\Store\ProduntoStore;
 use MediaWiki\Permissions\PermissionManager;
 use MediaWiki\Rest\Handler;
+use MediaWiki\Revision\RevisionRecord;
 use Wikimedia\Rdbms\IConnectionProvider;
 use Wikimedia\Timestamp\TimestampFormat;
 
@@ -52,7 +53,7 @@ class RecentDeploymentsHandler extends Handler {
 		foreach ( $revIdsByWiki as $wiki => $revIds ) {
 			$db = $this->dbProvider->getReplicaDatabase( $wiki );
 			$res = $db->newSelectQueryBuilder()
-				->select( [ 'rev_id', 'actor_user', 'actor_name', 'rev_timestamp', 'comment_text' ] )
+				->select( [ 'rev_id', 'actor_user', 'actor_name', 'rev_timestamp', 'rev_deleted', 'comment_text' ] )
 				->from( 'revision' )
 				->join( 'actor', null, 'rev_actor=actor_id' )
 				->join( 'comment', null, 'comment_id=rev_comment_id' )
@@ -60,10 +61,11 @@ class RecentDeploymentsHandler extends Handler {
 				->caller( __METHOD__ )
 				->fetchResultSet();
 			foreach ( $res as $row ) {
+				$deleted = (int)$row->rev_deleted;
 				$infosByWiki[$wiki][$row->rev_id] += [
-					'userText' => $row->actor_name,
+					'userText' => ( $deleted & RevisionRecord::DELETED_USER ) ? null : $row->actor_name,
 					'timestamp' => wfTimestamp( TimestampFormat::ISO_8601, $row->rev_timestamp ),
-					'summary' => $row->comment_text
+					'summary' => ( $deleted & RevisionRecord::DELETED_COMMENT ) ? null : $row->comment_text
 				];
 			}
 		}
