@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Tim Starling",
-			"Amire80"
+			"Amire80",
+			"Toliño"
 		]
 	},
 	"produnto-desc": "{{desc|name=Produnto|url=https://www.mediawiki.org/wiki/Extension:Produnto}}",
@@ -18,6 +19,6 @@
 	"produnto-update-json-error": "A JSON parse error when saving MediaWiki:Packages.json. Parameters:\n* $1: the localised error from FormatJson",
 	"produnto-update-missing-package": "When saving MediaWiki:Packages.json, either the package name or the version is wrong. Parameters:\n* $1: the package name\n* $2: the package version",
 	"produnto-update-module-conflict": "Used as a warning or error message.",
-	"produnto-sandbox-error": "Used as an error message",
+	"produnto-sandbox-error": "Error returned by the REST API when a sandbox upload fails.\n\nParameters:\n* $1 - semicolon-separated list of error messages",
 	"produnto-sandbox-preview-warning": "A warning shown when previewing a page."
 }
