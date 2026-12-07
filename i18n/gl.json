@@ -80,6 +80,7 @@
 	"produnto-dashboard-docs": "Documentación",
 	"produnto-dashboard-issues": "Problemas",
 	"produnto-dashboard-browse": "Navegar",
+	"produnto-dashboard-loading": "Cargando",
 	"produnto-dashboard-init-error": "Produciuse un erro ao cargar os paquetes: $1",
 	"produnto-dashboard-reload": "Recargar",
 	"produnto-dashboard-revert-summary": "Volver á despregadura do día $1",

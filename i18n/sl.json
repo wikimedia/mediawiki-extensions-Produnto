@@ -7,5 +7,11 @@
 	"restriction-produnto-update": "Umestitev",
 	"produnto-protect-level": "Raven zaščite uvajanja",
 	"produnto-viewer-protected": "Ta paket je zaščiten pred spremembami uvajanja (raven: $1; $2).",
-	"produnto-update-protected": "Paket $1 je zaščiten. Za njegovo namestitev ali odstranitev potrebujete pravico »$2«."
+	"produnto-update-protected": "Paket $1 je zaščiten. Za njegovo namestitev ali odstranitev potrebujete pravico »$2«.",
+	"action-produnto-update": "umeščanje Produnto paketov",
+	"right-produnto-update": "Umeščanje Produnto paketov",
+	"produntosandbox": "Produnto peskovnik",
+	"produnto-dashboard-special-desc": "Produnto paketi",
+	"produnto-dashboard-deploy": "Umesti",
+	"produnto-dashboard-loading": "Nalaganje"
 }

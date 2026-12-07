@@ -71,6 +71,7 @@
 	"produnto-dashboard-docs": "Dokumentation",
 	"produnto-dashboard-issues": "Probleme",
 	"produnto-dashboard-browse": "Durchsuchen",
+	"produnto-dashboard-loading": "Lade",
 	"produnto-dashboard-init-error": "Fehler beim Laden der Pakete: $1",
 	"produnto-dashboard-reload": "Neu laden",
 	"produnto-dashboard-ignore-warnings": "Ignorieren"

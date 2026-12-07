@@ -80,6 +80,7 @@
 	"produnto-dashboard-docs": "Dukumentiyada",
 	"produnto-dashboard-issues": "Arrimaha",
 	"produnto-dashboard-browse": "Baadh",
+	"produnto-dashboard-loading": "Soo raraya",
 	"produnto-dashboard-init-error": "Qalad ayaa ka dhacay soo dejinta xirmooyinka: $1",
 	"produnto-dashboard-reload": "Dib u soo rar",
 	"produnto-dashboard-revert-summary": "Ku noqo hirgelintii ahayd $1",

@@ -80,6 +80,7 @@
 	"produnto-dashboard-docs": "文档",
 	"produnto-dashboard-issues": "问题",
 	"produnto-dashboard-browse": "浏览",
+	"produnto-dashboard-loading": "正在加载",
 	"produnto-dashboard-init-error": "加载程序包出错：$1",
 	"produnto-dashboard-reload": "重新加载",
 	"produnto-dashboard-revert-summary": "恢复到$1时的部署",
