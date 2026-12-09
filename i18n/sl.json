@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Eleassar"
+		]
+	},
+	"action-produnto-update": "umeščanje Produnto paketov",
+	"right-produnto-update": "Umeščanje Produnto paketov",
+	"produntosandbox": "Produnto peskovnik",
+	"produnto-dashboard-special-desc": "Produnto paketi",
+	"produnto-dashboard-deploy": "Umesti"
+}
