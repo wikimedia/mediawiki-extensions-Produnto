@@ -80,6 +80,7 @@
 	"produnto-dashboard-docs": "Sənədləşdirmə",
 	"produnto-dashboard-issues": "Xətalar",
 	"produnto-dashboard-browse": "Gözdən keçir",
+	"produnto-dashboard-loading": "Yüklənir",
 	"produnto-dashboard-init-error": "Paketləri yükləmə xətası: $1",
 	"produnto-dashboard-reload": "Yenidən yüklə",
 	"produnto-dashboard-revert-summary": "$1 versiyasına qaytar",
