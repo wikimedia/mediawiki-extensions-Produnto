@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"produnto-desc": "Jestor de pacàji pal zvełupo de software su ła wiki",
+	"produnto-fetch-error": "Recupero mìa riusìo: $1",
+	"produnto-fetch-server-error": "Recupero mìa riusìo par un eror del server: $1 $2",
+	"produnto-fetch-connect-error": "Recupero mìa riusìo par un eror del server: $1",
+	"produnto-fetch-http-error": "Recupero mìa riusìo co un eror: $1 $2",
+	"produnto-fetch-no-manifest": "El pacàjo no’l contien un file manifesto.",
+	"produnto-fetch-manifest": "Eror in produnto.json: $1",
+	"produnto-fetch-manifest-schema": "Eror de vałidasion del schema in produnto.json: [$1] $2",
+	"produnto-fetch-module-missing": "El manifesto del pacàjo el fa referensa a un moduło «$1» col percorso «$2», ma sto percorso no’l eziste.",
+	"produnto-update-invalid": "Inposìbiłe salvar ła pàjina dei pacàji: elenco de pacàji mìa vàłido",
+	"produnto-update-json-error": "Inposìbiłe salvar ła pàjina dei pacàji: $1",
+	"produnto-sandbox-error": "Eror creando ła sabionara: $1",
+	"produnto-sandbox-preview-warning": "Sta anteprima ła ga doparà un pacàjo da ła to copia de laoro locałe. Dopo el salvatàjo ła podarìa no èsar conpagna."
+}
