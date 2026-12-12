@@ -49,4 +49,17 @@ class SandboxBuilderTest extends \MediaWikiUnitTestCase {
 		$builder->addFile( 'package1', 'file1', $hash, $text );
 		$this->assertFalse( $builder->commit() );
 	}
+
+	public function testMergeFailure() {
+		$stash = new class extends HashBagOStuff {
+			/** @inheritDoc */
+			public function merge( $key, callable $callback, $exptime = 0, $attempts = 10, $flags = 0 ) {
+				return false;
+			}
+		};
+		$builder = new SandboxBuilder( new SimpleFileAccess(), $stash, 1, 'sandbox1', [] );
+		$builder->addFile( 'package1', 'file1', hash( 'sha256', 'text' ), 'text' );
+		$this->assertFalse( $builder->commit() );
+		$this->assertFalse( $stash->get( $stash->makeKey( SandboxStore::SANDBOX_KEY_PREFIX, 1, 'sandbox1' ) ) );
+	}
 }

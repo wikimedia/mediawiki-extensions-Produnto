@@ -88,7 +88,7 @@ class SandboxBuilder {
 	 */
 	private function updateMeta( int $size ) {
 		$ok = true;
-		$this->stash->merge(
+		$merged = $this->stash->merge(
 			$this->getMetaKey(),
 			function ( $bag, $key, $currentValue, &$ttl ) use ( $size, &$ok ) {
 				$value = is_array( $currentValue ) ? $currentValue : [];
@@ -102,7 +102,8 @@ class SandboxBuilder {
 			},
 			SandboxStore::META_MAX_AGE
 		);
-		return $ok;
+		// If the merge failed, the sandbox is not counted in the quota
+		return $merged && $ok;
 	}
 
 	/**
