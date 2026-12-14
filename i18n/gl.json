@@ -73,6 +73,7 @@
 	"produnto-dashboard-revert-to-this": "Volver a esta despregadura",
 	"produnto-dashboard-new-deployment": "Nova despregadura",
 	"produnto-dashboard-active": "$1 (activo)",
+	"produnto-dashboard-not-deployed": "Sen despregar",
 	"produnto-dashboard-byline": "Por $1.",
 	"produnto-dashboard-byline-license": "Por $1. Licenza: $3.",
 	"produnto-dashboard-homepage": "Páxina de inicio",

@@ -73,6 +73,8 @@
 	"produnto-dashboard-revert-to-this": "Ku noqo hirgelintan",
 	"produnto-dashboard-new-deployment": "Hawlgal cusub",
 	"produnto-dashboard-active": "$1 (firfircoon)",
+	"produnto-dashboard-deployment-label": "$1 — $2",
+	"produnto-dashboard-not-deployed": "Weli lama hawlgelin",
 	"produnto-dashboard-byline": "Waxaa qoray $1.",
 	"produnto-dashboard-byline-license": "Waxaa qoray $1. Ruqsadda: $3.",
 	"produnto-dashboard-homepage": "Bogga hore",

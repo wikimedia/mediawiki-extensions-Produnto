@@ -73,6 +73,7 @@
 	"produnto-dashboard-revert-to-this": "Bu versiyaya qaytar",
 	"produnto-dashboard-new-deployment": "Yeni quraşdırma",
 	"produnto-dashboard-active": "$1 (aktiv)",
+	"produnto-dashboard-not-deployed": "Quraşdırılmayıb",
 	"produnto-dashboard-byline": "$1 tərəfindən.",
 	"produnto-dashboard-byline-license": "$1 tərəfindən. Lisenziya: $3.",
 	"produnto-dashboard-homepage": "Ana səhifə",
