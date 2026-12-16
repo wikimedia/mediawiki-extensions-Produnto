@@ -73,6 +73,7 @@
 	"produnto-dashboard-revert-to-this": "恢复到此部署",
 	"produnto-dashboard-new-deployment": "新部署",
 	"produnto-dashboard-active": "$1（活跃）",
+	"produnto-dashboard-not-deployed": "未部署",
 	"produnto-dashboard-byline": "作者为$1。",
 	"produnto-dashboard-byline-license": "作者为$1。许可协议：$3。",
 	"produnto-dashboard-homepage": "主页",
