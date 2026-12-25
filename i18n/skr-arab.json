@@ -1,7 +1,21 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
-	}
+	},
+	"produnto-desc": "وکی تے سافٹ ویئر ڈویلپمنٹ کیتے پیکیج منیجر",
+	"produnto-fetch-error": "گھنݨ ناکام: $1",
+	"produnto-fetch-server-error": "سرور خرابی دی وجہ توں گھنݨ ناکام: $1 $2",
+	"produnto-fetch-connect-error": "سرور خرابی دی وجہ توں گھنݨ ناکام: $1",
+	"produnto-fetch-http-error": "خرابی نال گھنݨ ناکام: $1 $2",
+	"produnto-fetch-no-manifest": "پیکیج وچ مینی فیسٹ فائل کائنی ہئی۔",
+	"produnto-fetch-manifest": "produnto.json وچ خرابی: $1",
+	"produnto-fetch-manifest-schema": "produnto.json وچ سکیما توثیق خرابی: [$1] $2",
+	"produnto-fetch-module-missing": "پیکیج مینی فیسٹ ماڈیول \"$1\" دا حوالہ ݙیندا ہے رستے \"$2\" نال، پر اینجھا کوئی رستہ موجود کائنی۔",
+	"produnto-update-invalid": "پیکیجز صفحہ محفوظ نئیں تھی سڳدا: درست پیکیج فہرست کائنی",
+	"produnto-update-json-error": "پیکیجز صفحہ محفوظ نئیں تھی سڳدا: $1",
+	"produnto-sandbox-error": "سینڈ باکس بݨاوݨ وچ خرابی: $1",
+	"produnto-sandbox-preview-warning": "ایں پیش منظر وچ تہاڈی مقامی کم کاپی توں پیکیج ورتیا ڳیا۔ محفوظ کرݨ تے ایہ اونویں نظر نہ آوے۔"
 }

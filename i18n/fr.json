@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Escargot bleu",
+			"SleaY"
+		]
+	},
+	"produnto-desc": "Gestionnaire de paquets pour le développement de logiciels dans les wikis",
+	"produnto-fetch-error": "Échec de la récupération : $1",
+	"produnto-fetch-server-error": "Échec de la récupération en raison d'une erreur serveur : $1 $2",
+	"produnto-fetch-connect-error": "Échec de la récupération en raison d'une erreur serveur : $1",
+	"produnto-fetch-http-error": "Échec de la récupération avec l'une erreur : $1 $2",
+	"produnto-fetch-no-manifest": "Le paquet ne contenait pas de fichier de manifeste.",
+	"produnto-fetch-manifest": "Erreur dans produnto.json : $1",
+	"produnto-fetch-manifest-schema": "Erreur de validation de schéma dans produnto.json : [$1] $2",
+	"produnto-fetch-module-missing": "Le manifeste du paquet fait référence à un module « $1 » avec le chemin « $2 », mais ce chemin n'existe pas.",
+	"produnto-update-invalid": "Impossible d'enregistrer la page des paquets : liste de paquets invalide",
+	"produnto-update-json-error": "Impossible d'enregistrer la page des paquets : $1",
+	"produnto-sandbox-error": "Erreur lors de la création du bac à sable : $1",
+	"produnto-sandbox-preview-warning": "Cette prévisualisation utilise un paquet de votre copie de travail locale. Le rendu de la page après enregistrement peut différer."
+}
