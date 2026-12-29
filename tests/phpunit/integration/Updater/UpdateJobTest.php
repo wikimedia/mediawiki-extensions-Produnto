@@ -3,7 +3,7 @@
 namespace MediaWiki\Extension\Produnto\Tests\Integration\Updater;
 
 use MediaWiki\Config\HashConfig;
-use MediaWiki\Deferred\LinksUpdate\TemplateLinksTable;
+use MediaWiki\DB\VirtualDomains;
 use MediaWiki\Extension\Produnto\ProduntoServices;
 use MediaWiki\Extension\Produnto\Store\DeploymentAccess;
 use MediaWiki\Extension\Produnto\Store\PackageAccess;
@@ -412,7 +412,7 @@ class UpdateJobTest extends \MediaWikiIntegrationTestCase {
 			$produntoServices->getRepoLinker(),
 			new ValidateDomainDbProvider(
 				$services->getConnectionProvider(),
-				TemplateLinksTable::VIRTUAL_DOMAIN
+				VirtualDomains::LINKS
 			),
 			$jqg,
 			$config
