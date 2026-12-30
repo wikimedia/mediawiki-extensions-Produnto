@@ -4,7 +4,7 @@ namespace MediaWiki\Extension\Produnto\Store;
 
 use MediaWiki\Extension\Produnto\RepoViewer\RepoLinker;
 use MediaWiki\WikiMap\WikiMap;
-use Wikimedia\MapCacheLRU\MapCacheLRU;
+use Wikimedia\ObjectCache\MapCacheLRU;
 use Wikimedia\Rdbms\IConnectionProvider;
 use Wikimedia\Rdbms\IDBAccessObject;
 use Wikimedia\Rdbms\IReadableDatabase;

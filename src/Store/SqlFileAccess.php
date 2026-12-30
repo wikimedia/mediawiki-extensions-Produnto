@@ -2,7 +2,7 @@
 
 namespace MediaWiki\Extension\Produnto\Store;
 
-use Wikimedia\MapCacheLRU\MapCacheLRU;
+use Wikimedia\ObjectCache\MapCacheLRU;
 use Wikimedia\Rdbms\IReadableDatabase;
 
 class SqlFileAccess implements FileAccess {

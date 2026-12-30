@@ -4,7 +4,7 @@ namespace MediaWiki\Extension\Produnto\Tests\Integration\RepoViewer;
 
 use MediaWiki\Extension\Produnto\ProduntoServices;
 use MediaWiki\Extension\Produnto\Store\PackageAccess;
-use MediaWiki\Linker\LinkTarget;
+use MediaWiki\Title\LinkTarget;
 
 /**
  * @covers \MediaWiki\Extension\Produnto\RepoViewer\RepoLinker

@@ -3,7 +3,7 @@
 namespace MediaWiki\Extension\Produnto\RepoViewer;
 
 use MediaWiki\Extension\Produnto\Store\PackageAccess;
-use MediaWiki\Linker\LinkTarget;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\TitleParser;
 
 /**
