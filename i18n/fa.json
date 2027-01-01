@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"LProfo"
+		]
+	},
+	"restriction-produnto-update": "به‌کاراندازی",
+	"produnto-dashboard-deployment": "به‌کاراندازی",
+	"produnto-dashboard-deploy": "به‌کاراندازی",
+	"produnto-dashboard-revert-to-this": "بازگردانی به این به‌کاراندازی",
+	"produnto-dashboard-new-deployment": "به‌کاراندازی تازه",
+	"produnto-dashboard-not-deployed": "به‌کارانداخته‌نشده",
+	"produnto-dashboard-deploy-success": "به‌کاراندازی موفق بود",
+	"produnto-dashboard-progress": "به‌کاراندازی درحال انجام است"
+}
